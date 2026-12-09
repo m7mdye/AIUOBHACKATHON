@@ -61,4 +61,4 @@ streamlit run app.py
 ## ☁️ النشر المجاني على السحابة (Streamlit Community Cloud)
 1. ارفع المشروع إلى مستودع عام (Public Repository) على **GitHub**.
 2. انتقل إلى [share.streamlit.io](https://share.streamlit.io) وسجّل الدخول بحساب GitHub.
-3. اختر المستودع والملف الرئيسي `app.py` واضغط **Deploy**. **Deploy**.
+3. اختر المستودع والملف الرئيسي `app.py` واضغط **Deploy**.
